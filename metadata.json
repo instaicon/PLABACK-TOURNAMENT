@@ -1,0 +1,7 @@
+{
+  "name": "Aristo-Store",
+  "description": "A premium, dark-mode-first digital products marketplace with a glassmorphic design and neon accents. Features include a full customer storefront, integrated Razorpay payments, and a powerful admin control panel for inventory and order management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
